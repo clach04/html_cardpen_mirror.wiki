@@ -1,8 +1,8 @@
 [CardPen](http://cardpen.mcdemarco.net/doc/examples.html)
 
-* [About](http://cardpen.mcdemarco.net/doc/index.html)
-* [How To](http://cardpen.mcdemarco.net/doc/howto.html)
-* [Examples](http://cardpen.mcdemarco.net/doc/examples.html)
+* [About](https://github.com/clach04/html_cardpen_mirror/wiki)
+* [How To](https://github.com/clach04/html_cardpen_mirror/wiki/How-To-Use-CardPen)
+* [Examples](https://github.com/clach04/html_cardpen_mirror/wiki/Examples)
 
 # CardPen Examples
 
@@ -90,6 +90,6 @@ I had a few choices of rulebook (booklet) sizes from The Game Crafter, but it's 
 
 The magnifying glass is an SVG originally from [Game-icons.net](http://game-icons.net); I edited it manually. I also made the player count/age/time icons on the box, partly manually and partly in [Boxy SVG](https://boxy-svg.com), an SVG editor for the Mac. The main tartan (darker blue) is registered to the RSCDS; the alternate (lighter blue) tartan is Bell of the Borders. Dances were collected from [the Scottish Country Dance Database](https://my.strathspey.org/dd/index/).
 
-* [About](http://cardpen.mcdemarco.net/doc/index.html)
-* [How To](http://cardpen.mcdemarco.net/doc/howto.html)
-* [Examples](http://cardpen.mcdemarco.net/doc/examples.html)
+* [About](https://github.com/clach04/html_cardpen_mirror/wiki)
+* [How To](https://github.com/clach04/html_cardpen_mirror/wiki/How-To-Use-CardPen)
+* [Examples](https://github.com/clach04/html_cardpen_mirror/wiki/Examples)
