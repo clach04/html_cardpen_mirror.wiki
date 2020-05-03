@@ -1,7 +1,7 @@
 From [CardPen](http://cardpen.mcdemarco.net/doc/index.html)
 
 * [About](https://github.com/clach04/html_cardpen_mirror/wiki)
-* [How To](http://cardpen.mcdemarco.net/doc/howto.html)
+* [How To](https://github.com/clach04/html_cardpen_mirror/wiki/How-To-Use-CardPen)
 * [Examples](http://cardpen.mcdemarco.net/doc/examples.html)
 
 # About CardPen
@@ -99,6 +99,6 @@ CardPen is licensed under the GNU General Public License v3.0.
 
 This is CardPen version 1.0.1, © 2017.
 
-* [About](http://cardpen.mcdemarco.net/doc/index.html)
-* [How To](http://cardpen.mcdemarco.net/doc/howto.html)
+* [About](https://github.com/clach04/html_cardpen_mirror/wiki)
+* [How To](https://github.com/clach04/html_cardpen_mirror/wiki/How-To-Use-CardPen)
 * [Examples](http://cardpen.mcdemarco.net/doc/examples.html)
