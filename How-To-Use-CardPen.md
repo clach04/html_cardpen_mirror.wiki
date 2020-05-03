@@ -1,8 +1,8 @@
 [CardPen](http://cardpen.mcdemarco.net/doc/howto.html)
 
-* [About](http://cardpen.mcdemarco.net/doc/index.html)
-* [How To](http://cardpen.mcdemarco.net/doc/howto.html)
-* [Examples](http://cardpen.mcdemarco.net/doc/examples.html)
+* [About](https://github.com/clach04/html_cardpen_mirror/wiki)
+* [How To](https://github.com/clach04/html_cardpen_mirror/wiki/How-To-Use-CardPen)
+* [Examples](https://github.com/clach04/html_cardpen_mirror/wiki/Examples)
 
 # How To Use CardPen
 
@@ -210,6 +210,6 @@ The **Show All** button next to the card sizes will show you all the built-in ca
 
 Some sizes are included because sleeves for them are common, though no one will print them for you---most notably, euroGame and euroMiniGame.
 
-* [About](http://cardpen.mcdemarco.net/doc/index.html)
-* [How To](http://cardpen.mcdemarco.net/doc/howto.html)
-* [Examples](http://cardpen.mcdemarco.net/doc/examples.html)
+* [About](https://github.com/clach04/html_cardpen_mirror/wiki)
+* [How To](https://github.com/clach04/html_cardpen_mirror/wiki/How-To-Use-CardPen)
+* [Examples](https://github.com/clach04/html_cardpen_mirror/wiki/Examples)
