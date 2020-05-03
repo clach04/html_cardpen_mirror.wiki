@@ -2,7 +2,7 @@ From [CardPen](http://cardpen.mcdemarco.net/doc/index.html)
 
 * [About](https://github.com/clach04/html_cardpen_mirror/wiki)
 * [How To](https://github.com/clach04/html_cardpen_mirror/wiki/How-To-Use-CardPen)
-* [Examples](http://cardpen.mcdemarco.net/doc/examples.html)
+* [Examples](https://github.com/clach04/html_cardpen_mirror/wiki/Examples)
 
 # About CardPen
 
@@ -101,4 +101,4 @@ This is CardPen version 1.0.1, © 2017.
 
 * [About](https://github.com/clach04/html_cardpen_mirror/wiki)
 * [How To](https://github.com/clach04/html_cardpen_mirror/wiki/How-To-Use-CardPen)
-* [Examples](http://cardpen.mcdemarco.net/doc/examples.html)
+* [Examples](https://github.com/clach04/html_cardpen_mirror/wiki/Examples)
