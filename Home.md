@@ -1,6 +1,6 @@
-[CardPen](http://cardpen.mcdemarco.net/doc/index.html)
+From [CardPen](http://cardpen.mcdemarco.net/doc/index.html)
 
-* [About](http://cardpen.mcdemarco.net/doc/index.html)
+* [About](https://github.com/clach04/html_cardpen_mirror/wiki)
 * [How To](http://cardpen.mcdemarco.net/doc/howto.html)
 * [Examples](http://cardpen.mcdemarco.net/doc/examples.html)
 
